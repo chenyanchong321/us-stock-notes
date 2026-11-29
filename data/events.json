@@ -1,12 +1,6 @@
 {
- "updated": "2026-11-28 11:23 北京时间",
+ "updated": "2026-11-29 10:23 北京时间",
  "earnings": [
-  {
-   "d": "2026-11-27",
-   "code": "03690",
-   "name": "美团",
-   "est": false
-  },
   {
    "d": "2026-12-01",
    "code": "SIVEF",
@@ -287,6 +281,12 @@
    "d": "2027-02-23",
    "code": "SMMT",
    "name": "Summit Therapeutics",
+   "est": true
+  },
+  {
+   "d": "2027-02-24",
+   "code": "02590",
+   "name": "极智嘉",
    "est": true
   }
  ]
