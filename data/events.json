@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-01 18:30 北京时间",
+ "updated": "2026-12-01 18:45 北京时间",
  "earnings": [
   {
    "d": "2026-12-01",
    "code": "SIVEF",
    "name": "Sivers Semiconductors",
-   "est": false
+   "est": true
   },
   {
    "d": "2026-12-01",
    "code": "RBRK",
    "name": "Rubrik",
-   "est": false
+   "est": true
   },
   {
    "d": "2026-12-01",
