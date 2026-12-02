@@ -1,36 +1,6 @@
 {
- "updated": "2026-12-03 04:45 北京时间",
+ "updated": "2026-12-03 05:00 北京时间",
  "earnings": [
-  {
-   "d": "2026-12-02",
-   "code": "MRVL",
-   "name": "迈威尔科技",
-   "est": true
-  },
-  {
-   "d": "2026-12-02",
-   "code": "CRDO",
-   "name": "Credo Technology",
-   "est": true
-  },
-  {
-   "d": "2026-12-02",
-   "code": "MDB",
-   "name": "MongoDB",
-   "est": true
-  },
-  {
-   "d": "2026-12-02",
-   "code": "OKTA",
-   "name": "Okta",
-   "est": true
-  },
-  {
-   "d": "2026-12-02",
-   "code": "ASAN",
-   "name": "Asana",
-   "est": true
-  },
   {
    "d": "2026-12-03",
    "code": "CRM",
