@@ -1,18 +1,6 @@
 {
- "updated": "2026-12-04 04:58 北京时间",
+ "updated": "2026-12-04 05:04 北京时间",
  "earnings": [
-  {
-   "d": "2026-12-03",
-   "code": "CRM",
-   "name": "赛富时（Salesforce）",
-   "est": true
-  },
-  {
-   "d": "2026-12-03",
-   "code": "SNOW",
-   "name": "Snowflake",
-   "est": true
-  },
   {
    "d": "2026-12-09",
    "code": "SNPS",
