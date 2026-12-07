@@ -1,5 +1,5 @@
 {
- "run": "2026-11-30 23:41 北京时间",
+ "run": "2026-12-07 11:39 北京时间",
  "markets": {
   "港股": {
    "ok": true,
@@ -8,30 +8,35 @@
    "anchor_date": "2026-10-31",
    "anchor_source": "HKMA月报(市值+恒指官方配对)",
    "diag": [
-    "HKMA 2026-10: 42,404,764 百万港元 × 0.1277 = 5.41T"
+    "HKMA 2026-10: 42,404,764 百万港元 × 0.1276 = 5.41T"
    ]
   },
   "日本": {
    "ok": true,
-   "cap_usd_t": 8.53,
-   "index_anchor": 63290.109375,
-   "anchor_date": "2026-10-30",
+   "cap_usd_t": 8.24,
+   "index_anchor": 60070.75,
+   "anchor_date": "2026-11-30",
    "anchor_source": "JPX官方月末市值Excel",
    "diag": [
     "JPX xlsx sheets: ['株式時価総額 Market Capitalization', '株式時価総額 Market Capitalizatio (旧)']",
-    "JPX 株式時価総額 Market Capitalization 最近行: 2026-10-30 原始值 1,345,999,459",
-    "按百万円解释 → 8.53万亿美元",
+    "JPX 株式時価総額 Market Capitalization 最近行: 2026-11-30 原始值 1,314,278,215",
+    "按百万円解释 → 8.24万亿美元",
     "✓ 单位=百万円"
    ]
   },
   "A股": {
-   "ok": true,
-   "cap_usd_t": 15.3,
-   "index_anchor": 4114.31640625,
-   "anchor_date": "2026-11-30",
-   "anchor_source": "ECS哨站(沪深交易所官方)",
+   "ok": false,
+   "error": "深交所7天内无有效数据（海外IP被拒或接口变更）: <urlopen error [Errno 104] Connection reset by peer>",
    "diag": [
-    "ECS哨站 2026-11-30: 沪+深 1,016,126 亿元 × 0.1506 = 15.30T；沪深300@2026-11-30=4114.31640625"
+    "ECS哨站数据读取失败: Yahoo 000300.SS 在 2026-12-03 前无交易日数据，转直抓",
+    "深交所 2026-12-07 第1次失败: <urlopen error [Errno 104] Connection reset by peer>",
+    "深交所 2026-12-07 空表（非交易日），回退前一日",
+    "深交所 2026-12-06 空表（非交易日），回退前一日",
+    "深交所 2026-12-05 空表（非交易日），回退前一日",
+    "深交所 2026-12-04 空表（非交易日），回退前一日",
+    "深交所 2026-12-03 空表（非交易日），回退前一日",
+    "深交所 2026-12-02 空表（非交易日），回退前一日",
+    "深交所 2026-12-01 空表（非交易日），回退前一日"
    ]
   },
   "韩国": {
@@ -42,17 +47,17 @@
    "ok": true,
    "changed": false,
    "diag": [
-    "^DWCF 健康（最后 2026-11-30），无需变更"
+    "^DWCF 健康（最后 2026-12-04），无需变更"
    ]
   },
   "标普月线": {
    "ok": true,
-   "n": 1199,
-   "range": "1927-01~2026-11",
+   "n": 1200,
+   "range": "1927-01~2026-12",
    "diag": [
-    "datahub 1870行 首行[Date,SP500,Dividend,Earnings,Consumer Price Index,]",
-    "datahub 采纳 1197 个月（希勒月均价，1985年前专用；之后被Yahoo收盘覆盖）",
-    "yahoo 分块覆盖 504 点"
+    "datahub 1873行 首行[Date,SP500,Dividend,Earnings,Consumer Price Index,]",
+    "datahub 采纳 1200 个月（希勒月均价，1985年前专用；之后被Yahoo收盘覆盖）",
+    "yahoo 分块覆盖 505 点"
    ]
   }
  }
