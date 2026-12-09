@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09 18:30 北京时间",
+ "updated": "2026-12-09 18:45 北京时间",
  "earnings": [
   {
    "d": "2026-12-09",
    "code": "SNPS",
    "name": "新思科技",
-   "est": false
+   "est": true
   },
   {
    "d": "2026-12-09",
@@ -17,7 +17,7 @@
    "d": "2026-12-09",
    "code": "AVAV",
    "name": "AeroVironment",
-   "est": false
+   "est": true
   },
   {
    "d": "2026-12-10",
