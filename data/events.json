@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-22 22:30 北京时间",
+ "updated": "2026-12-22 22:38 北京时间",
  "earnings": [
+  {
+   "d": "2027-01-08",
+   "code": "APLD",
+   "name": "Applied Digital",
+   "est": false
+  },
   {
    "d": "2027-01-08",
    "code": "6506",
@@ -245,6 +251,12 @@
    "d": "2027-02-12",
    "code": "CCJ",
    "name": "Cameco",
+   "est": false
+  },
+  {
+   "d": "2027-02-12",
+   "code": "6481",
+   "name": "THK",
    "est": false
   },
   {
