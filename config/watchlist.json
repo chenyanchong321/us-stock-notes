@@ -6315,6 +6315,20 @@
      "ath_floor": 0
     },
     {
+     "name": "Anthropic",
+     "code": "ANT",
+     "market": "美股",
+     "yahoo": "ANT",
+     "currency": "$",
+     "mcap_base": {
+      "prefix": "$",
+      "yi": 20027.24012,
+      "approx": false
+     },
+     "mcap_base_price": 149.83,
+     "ath_floor": 0
+    },
+    {
      "name": "Palantir",
      "code": "PLTR",
      "market": "美股",
@@ -6722,6 +6736,7 @@
     {
      "name": "数据与 AI 应用",
      "codes": [
+      "ANT",
       "PLTR",
       "SNOW",
       "DDOG",
